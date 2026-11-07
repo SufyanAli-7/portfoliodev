@@ -191,6 +191,16 @@ I design and manage both NoSQL and relational databases: schema planning, foreig
 
 **Overview:** SlideX LMS is an all-in-one educational platform connecting instructors, students, and institutional administrators with structured course delivery, interactive media, RBAC permissions, and transparent progress analytics.
 
+### BeautyAura AI
+- **Category:** AI Fashion & Beauty Lab · SaaS Web Application
+- **Stack:** React, Next.js, Node.js, Express, Tailwind CSS, Stripe, AI Studio APIs
+- **Detail Page:** https://sufyanali.dev/projects/beautyaura
+- **Live URL:** https://m5294326.insforge.site/
+
+**Tagline:** Next-Gen AI fashion, virtual try-on, and beauty makeover platform.
+
+**Overview:** BeautyAura AI is an all-in-one AI fashion lab and makeover studio empowering users to transform portraits, try on couture garments, style hairstyles and beards, and retouch skin with neural precision across 5 specialized AI studios.
+
 ### that. Marketing
 - **Category:** Digital Agency Platform · Web Application
 - **Stack:** React, Next.js, Node.js, Framer Motion, Tailwind CSS, Vercel

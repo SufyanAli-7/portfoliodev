@@ -17,6 +17,7 @@
 - [Database Architecture & Optimization](https://sufyanali.dev/#capabilities): Database design and performance optimization across MongoDB, PostgreSQL, MySQL, Redis, Supabase, Prisma ORM, and Firebase.
 
 ## Selected Work
+- [BeautyAura AI](https://sufyanali.dev/projects/beautyaura): All-in-one AI fashion, beauty makeover & virtual try-on SaaS platform with 5 specialized creative studios and Stripe billing. Live: [m5294326.insforge.site](https://m5294326.insforge.site/). (AI · Fashion Tech · Next.js · React · Stripe · Tailwind CSS)
 - [QuickCart](https://sufyanali.dev/projects/quickcart): Full-featured modern e-commerce web platform with product catalog, cart management, and seamless checkout experience. Live: [quick-cart-client-alpha.vercel.app](https://quick-cart-client-alpha.vercel.app/). (E-Commerce · Web Application · React · Node.js · MongoDB · Tailwind CSS)
 - [SlideX LMS](https://sufyanali.dev/projects/slidex-lms): Full-stack Learning Management System with structured course delivery, interactive media, and role-based portals. Live: [lms-client-blush.vercel.app](https://lms-client-blush.vercel.app/). (LMS · Web Application · MERN Stack · Next.js · Express)
 - [that. Marketing](https://sufyanali.dev/projects/that-marketing): Modern digital agency web platform engineered for high-impact visual narrative and lead generation. Live: [markting-site-deploy-18-10-2025.vercel.app](https://markting-site-deploy-18-10-2025.vercel.app/). (Agency · Web Application · React · Next.js · Framer Motion)

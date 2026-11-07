@@ -5,16 +5,28 @@ export const PROJECTS_PAGE_CONFIG = {
   description:
     "An indexed repository of digital constructs, experimental protocols, and refined architectural software interfaces.",
   metaStats: [
-    { label: "TOTAL_ENTRIES:", value: "04" },
-    { label: "LAST_UPDATE:", value: "26.10.2026" },
+    { label: "TOTAL_ENTRIES:", value: "05" },
+    { label: "LAST_UPDATE:", value: "07.11.2026" },
     { label: "STATUS:", value: "OPERATIONAL" },
   ],
 };
 
 export const PROJECTS_LIST = [
   {
+    id: "beautyaura",
+    date: "NOV 07, 2026",
+    title: "BEAUTYAURA AI",
+    category: "AI FASHION & BEAUTY LAB",
+    description:
+      "All-in-one AI fashion, beauty makeover & virtual try-on SaaS platform — 5 specialized creative studios, 4K lossless rendering, and Stripe subscription engine.",
+    image: "/images/beautyaura-mockups/01-landing.png",
+    alt: "BeautyAura AI fashion and beauty makeover platform hero showcase",
+    tags: ["React", "Next.js", "Tailwind CSS", "Stripe", "AI Studio APIs"],
+    liveUrl: "https://m5294326.insforge.site",
+  },
+  {
     id: "quickcart",
-    date: "APR 11, 2026",
+    date: "AUG 11, 2026",
     title: "QUICKCART",
     category: "FULL-STACK E-COMMERCE",
     description:
@@ -26,7 +38,7 @@ export const PROJECTS_LIST = [
   },
   {
     id: "slidex-lms",
-    date: "APR 11, 2026",
+    date: "AUG 11, 2026",
     title: "SLIDEX LMS",
     category: "EDTECH LEARNING SYSTEM",
     description:
@@ -38,7 +50,7 @@ export const PROJECTS_LIST = [
   },
   {
     id: "that-marketing",
-    date: "APR 11, 2026",
+    date: "AUG 11, 2026",
     title: "THAT. MARKETING",
     category: "DIGITAL AGENCY PLATFORM",
     description:
@@ -50,7 +62,7 @@ export const PROJECTS_LIST = [
   },
   {
     id: "taskly",
-    date: "APR 11, 2026",
+    date: "AUG 11, 2026",
     title: "TASKLY",
     category: "PRODUCTIVITY SUITE",
     description:
@@ -65,25 +77,25 @@ export const PROJECTS_LIST = [
 export const STACK_ANALYSIS_CONFIG = {
   title: "STACK_ANALYSIS",
   columns: [
-  [
-    { label: "FRONTEND", value: "Next.js / React / React Native" },
-    { label: "STYLING", value: "Tailwind CSS / shadcn / Ant Design" },
-    { label: "LANGUAGES", value: "JavaScript / TypeScript" },
+    [
+      { label: "FRONTEND", value: "Next.js / React / React Native" },
+      { label: "STYLING", value: "Tailwind CSS / shadcn / Ant Design" },
+      { label: "LANGUAGES", value: "JavaScript / TypeScript" },
+    ],
+    [
+      { label: "BACKEND", value: "Node.js / Express.js" },
+      { label: "DATABASE", value: "MongoDB / PostgreSQL / Redis" },
+      { label: "ORM", value: "Prisma / Mongoose" },
+    ],
+    [
+      { label: "AUTH", value: "JWT / Clerk / OAuth" },
+      { label: "PAYMENTS", value: "Stripe" },
+      { label: "DEPLOYMENT", value: "Vercel / Docker / VPS / AWS" },
+    ],
+    [
+      { label: "STATE", value: "Redux / Zustand" },
+      { label: "VERSIONING", value: "Git / GitHub" },
+      { label: "INTEGRATION", value: "REST APIs / AI APIs / CI/CD" },
+    ],
   ],
-  [
-    { label: "BACKEND", value: "Node.js / Express.js" },
-    { label: "DATABASE", value: "MongoDB / PostgreSQL / Redis" },
-    { label: "ORM", value: "Prisma / Mongoose" },
-  ],
-  [
-    { label: "AUTH", value: "JWT / Clerk / OAuth" },
-    { label: "PAYMENTS", value: "Stripe" },
-    { label: "DEPLOYMENT", value: "Vercel / Docker / VPS / AWS" },
-  ],
-  [
-    { label: "STATE", value: "Redux / Zustand" },
-    { label: "VERSIONING", value: "Git / GitHub" },
-    { label: "INTEGRATION", value: "REST APIs / AI APIs / CI/CD" },
-  ],
-],
 };

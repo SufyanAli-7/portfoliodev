@@ -14,6 +14,11 @@ export function generateStaticParams() {
 }
 
 const PROJECT_SEO_MAP = {
+  beautyaura: {
+    title: "BeautyAura AI | Next-Gen AI Fashion & Makeover Platform",
+    description:
+      "All-in-one AI fashion, beauty makeover, and virtual try-on studio with 5 specialized AI engines and Stripe billing built by Sufyan Ali.",
+  },
   quickcart: {
     title: "QuickCart | Full Stack E-Commerce Platform",
     description:

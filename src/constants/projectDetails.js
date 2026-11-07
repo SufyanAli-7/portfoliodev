@@ -1,6 +1,61 @@
 import { PROJECTS_DATA } from "./projects";
 
+const THAT_MARKETING_SCREENS = [
+  {
+    id: "01",
+    num: "01",
+    title: "Agency Hero & Metrics",
+    caption: "Hero banner showcasing 100+ projects delivered, 150+ global clients, and trusted brand partners.",
+    src: "/images/that-marketing-mockups/01-hero.png",
+  },
+  {
+    id: "02",
+    num: "02",
+    title: "Services Matrix",
+    caption: "Grid of agency capabilities across web development, UI/UX design, branding, and technical consulting.",
+    src: "/images/that-marketing-mockups/02-services.png",
+  },
+  {
+    id: "03",
+    num: "03",
+    title: "Portfolio & Case Studies",
+    caption: "Categorized project showcase featuring live case studies and multi-discipline portfolio items.",
+    src: "/images/that-marketing-mockups/03-portfolio.png",
+  },
+  {
+    id: "04",
+    num: "04",
+    title: "Client Testimonials & Insights",
+    caption: "Social proof feedback carousel from international founders and digital transformation thought leadership.",
+    src: "/images/that-marketing-mockups/04-testimonials.png",
+  },
+  {
+    id: "05",
+    num: "05",
+    title: "Consultation Booking Flow",
+    caption: "Seamless booking interface connecting enterprise clients with top 5% vetted project managers.",
+    src: "/images/that-marketing-mockups/05-consultation.png",
+  },
+  {
+    id: "06",
+    num: "06",
+    title: "Mobile Responsive Experience",
+    caption: "Adaptive mobile viewport ensuring rapid touch navigation and on-the-go appointment scheduling.",
+    src: "/images/that-marketing-mockups/06-phone-style.png",
+  },
+  {
+    id: "07",
+    num: "07",
+    title: "Multi-Angle Perspective",
+    caption: "Perspective overview illustrating consistent agency design language across key platform sections.",
+    src: "/images/that-marketing-mockups/07-diagonal-style.png",
+  },
+];
+
 const getProjectScreens = (id, fallbackHero) => {
+  if (id === "that-marketing") {
+    return THAT_MARKETING_SCREENS;
+  }
   const found = PROJECTS_DATA.find((p) => p.id === id);
   if (found && found.screens && found.screens.length > 0) {
     return found.screens;
@@ -17,9 +72,44 @@ const getProjectScreens = (id, fallbackHero) => {
 };
 
 export const PROJECT_DETAILS_MAP = {
+  beautyaura: {
+    id: "beautyaura",
+    archiveCode: "PROJECT_ARCHIVE_001",
+    title: "BEAUTYAURA AI",
+    liveUrl: "https://m5294326.insforge.site",
+    backdropColor: "#FF5E00",
+    heroImage: "/images/beautyaura-mockups/01-landing.png",
+    heroBadge: "PRODUCTION_V2.0",
+    screens: getProjectScreens("beautyaura", "/images/beautyaura-mockups/01-landing.png"),
+    overviewSectionNumber: "01 / OVERVIEW",
+    overviewHeadline: "NEXT-GEN AI\nFASHION & VIRTUAL\nTRY-ON PLATFORM.",
+    overviewLabel: "OVERVIEW",
+    overviewBody:
+      "BeautyAura AI is an all-in-one AI fashion lab and makeover studio empowering users to transform portraits, try on couture garments, style hairstyles and beards, and retouch skin with neural precision.",
+    challengeLabel: "CHALLENGE",
+    challengeBody:
+      "Orchestrated 5 distinct generative AI model pipelines with asynchronous queue processing, sub-second live canvas rendering, and granular credit deduction via Stripe subscriptions.",
+    techSpecsSectionNumber: "02 / TECH_SPECS",
+    techSpecs: [
+      { id: "role", label: "ROLE", value: "FULL-STACK ARCHITECT" },
+      { id: "timeline", label: "TIMELINE", value: "2 MONTHS" },
+      { id: "stack", label: "STACK", value: "NEXT.JS / AI / STRIPE" },
+      {
+        id: "status",
+        label: "STATUS",
+        value: "LIVE / READY",
+        href: "https://m5294326.insforge.site",
+      },
+    ],
+    nextProjectSectionNumber: "03 / NEXT_PROJECT",
+    nextProject: {
+      id: "quickcart",
+      title: "QUICKCART",
+    },
+  },
   quickcart: {
     id: "quickcart",
-    archiveCode: "PROJECT_ARCHIVE_001",
+    archiveCode: "PROJECT_ARCHIVE_002",
     title: "QUICKCART",
     liveUrl: "https://quick-cart-client-alpha.vercel.app",
     backdropColor: "#EA580C",
@@ -54,7 +144,7 @@ export const PROJECT_DETAILS_MAP = {
   },
   "slidex-lms": {
     id: "slidex-lms",
-    archiveCode: "PROJECT_ARCHIVE_002",
+    archiveCode: "PROJECT_ARCHIVE_003",
     title: "SLIDEX LMS",
     liveUrl: "https://lms-client-blush.vercel.app",
     backdropColor: "#111827",
@@ -89,7 +179,7 @@ export const PROJECT_DETAILS_MAP = {
   },
   "that-marketing": {
     id: "that-marketing",
-    archiveCode: "PROJECT_ARCHIVE_003",
+    archiveCode: "PROJECT_ARCHIVE_004",
     title: "THAT. MARKETING",
     liveUrl: "https://markting-site-deploy-18-10-2025.vercel.app",
     backdropColor: "#FF751F",
@@ -124,7 +214,7 @@ export const PROJECT_DETAILS_MAP = {
   },
   taskly: {
     id: "taskly",
-    archiveCode: "PROJECT_ARCHIVE_004",
+    archiveCode: "PROJECT_ARCHIVE_005",
     title: "TASKLY",
     liveUrl: "https://github.com/SufyanAli-7/Taskly-Client-Expo",
     backdropColor: "#6366F1",
@@ -153,10 +243,10 @@ export const PROJECT_DETAILS_MAP = {
     ],
     nextProjectSectionNumber: "03 / NEXT_PROJECT",
     nextProject: {
-      id: "quickcart",
-      title: "QUICKCART",
+      id: "beautyaura",
+      title: "BEAUTYAURA AI",
     },
   },
 };
 
-export const DEFAULT_PROJECT_DETAIL = PROJECT_DETAILS_MAP.quickcart;
+export const DEFAULT_PROJECT_DETAIL = PROJECT_DETAILS_MAP.beautyaura;
